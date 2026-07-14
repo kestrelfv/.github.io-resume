@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kestrel - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            width: 35%;
+            background-color: #A0503D;
+            color: white;
+            padding: 40px 30px;
+            clip-path: polygon(0 0, 100% 0, 90% 100%, 0 100%);
+        }
+
+        .main-content {
+            width: 65%;
+            padding: 40px 40px;
+            background-color: #f9f9f9;
+        }
+
+        /* Sidebar Styling */
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.2);
+            margin: 0 auto 30px;
+            border: 3px solid white;
+            object-fit: cover;
+        }
+
+        .name {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .section-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #C4886B;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 8px;
+        }
+
+        .personal-details {
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .detail-icon {
+            width: 16px;
+            height: 16px;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .skills-list, .languages-list {
+            font-size: 13px;
+            line-height: 2;
+        }
+
+        .skill-item, .language-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .skill-name, .language-name {
+            flex: 1;
+        }
+
+        .skill-dots, .language-dots {
+            display: flex;
+            gap: 4px;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: #C4886B;
+        }
+
+        .dot.empty {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .hobbies-list {
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .hobby-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .hobby-icon {
+            width: 10px;
+            height: 10px;
+            background-color: #C4886B;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        /* Main Content Styling */
+        .header-title {
+            font-size: 32px;
+            color: #A0503D;
+            margin-bottom: 30px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .job-section {
+            margin-bottom: 30px;
+        }
+
+        .job-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #A0503D;
+            margin-bottom: 5px;
+        }
+
+        .company-name {
+            font-size: 12px;
+            color: #0066CC;
+            text-decoration: underline;
+            margin-bottom: 10px;
+        }
+
+        .job-description {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .achievements {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .achievements ul {
+            list-style: none;
+            margin-left: 15px;
+            margin-bottom: 15px;
+        }
+
+        .achievements li {
+            position: relative;
+            padding-left: 15px;
+            margin-bottom: 8px;
+        }
+
+        .achievements li:before {
+            content: "•";
+            color: #A0503D;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .company-link {
+            color: #0066CC;
+            text-decoration: none;
+        }
+
+        .company-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="name">Kestrel</div>
+            
+            <div class="profile-photo" style="background: linear-gradient(135deg, #8B4513 0%, #A0503D 100%);"></div>
+
+            <div class="section-title">Personal details</div>
+            <div class="personal-details">
+                <div class="detail-item">
+                    <span style="font-size: 14px;">📍</span>
+                    <span>Kestrel</span>
+                </div>
+                <div class="detail-item">
+                    <span style="font-size: 14px;">✉️</span>
+                    <span>voral2513@gmail.com</span>
+                </div>
+                <div class="detail-item">
+                    <span style="font-size: 14px;">📱</span>
+                    <span>07381920210</span>
+                </div>
+                <div class="detail-item">
+                    <span style="font-size: 14px;">📅</span>
+                    <span>26 February 2013</span>
+                </div>
+                <div class="detail-item">
+                    <span style="font-size: 14px;">♂️</span>
+                    <span>Male</span>
+                </div>
+                <div class="detail-item">
+                    <span style="font-size: 14px;">🌐</span>
+                    <span>English</span>
+                </div>
+            </div>
+
+            <div class="section-title">Skills</div>
+            <div class="skills-list">
+                <div class="skill-item">
+                    <span class="skill-name">GFX</span>
+                    <div class="skill-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot empty"></div>
+                        <div class="dot empty"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Server Revamps</span>
+                    <div class="skill-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Customization</span>
+                    <div class="skill-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Active</span>
+                    <div class="skill-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-title">Languages</div>
+            <div class="languages-list">
+                <div class="language-item">
+                    <span class="language-name">English</span>
+                    <div class="language-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </div>
+                <div class="language-item">
+                    <span class="language-name">French</span>
+                    <div class="language-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot empty"></div>
+                        <div class="dot empty"></div>
+                    </div>
+                </div>
+                <div class="language-item">
+                    <span class="language-name">German</span>
+                    <div class="language-dots">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot empty"></div>
+                        <div class="dot empty"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-title">Hobbies</div>
+            <div class="hobbies-list">
+                <div class="hobby-item">
+                    <div class="hobby-icon"></div>
+                    <span>Fortnite</span>
+                </div>
+                <div class="hobby-item">
+                    <div class="hobby-icon"></div>
+                    <span>Coding</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <h1 class="header-title">ESPORTS ORGANISATION</h1>
+
+            <!-- CEO Position -->
+            <div class="job-section">
+                <div class="job-title">CEO</div>
+                <div class="company-name"><a href="#" class="company-link">Undone Esports</a></div>
+                <div class="job-description">
+                    I pursued a key leadership role in overseeing the organization's operational and contributing to its long-term strategic growth. I led the development and execution of initiatives designed to strengthen our competitive presence, increase brand visibility, and position the organisation for sustained success within the esports industry. Working closely with senior leadership, I helped shape organisational strategy, identify new growth opportunities, and ensure that our operational objectives aligned with key strategic priorities. Among my key responsibilities were developing relationships with partners, sponsors, and external stakeholders, conducting multi-department collaborations to streamline workflows, improve operational efficiency, and support both competitive roster and business development teams. I was responsible for mentoring and cultivating the foundation for the organisation's continued growth.
+                </div>
+            </div>
+
+            <!-- CEO Winter Position -->
+            <div class="job-section">
+                <div class="job-title">CEO</div>
+                <div class="company-name">Winter</div>
+                <div class="job-description">
+                    I worked as a Chief Executive Officer (CEO), taking on a leadership role despite being with the team for only a relatively short period. Throughout my tenure, I focused on supporting both the growth of the community and the internal structure of the organization. Some of my key contributions included:
+                </div>
+                <div class="achievements">
+                    <ul>
+                        <li>Assisting and mentoring newly joined team members, helping them understand their responsibilities within their new environment.</li>
+                        <li>Supporting the continuous development and growth of the organization.</li>
+                        <li>Collaborating with other staff members to establish and organize the server's layout, ensuring channels, structure, well-designed, efficient, and ready for members to navigate.</li>
+                        <li>Providing leadership and guidance to teams in achieving their goals, assisting with decision-making, and helping maintain a professional and welcoming atmosphere within the organization communication, and the user experience for both existing and new members.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Senior Management -->
+            <div class="job-section">
+                <div class="job-title">Senior Management</div>
+                <div class="company-name">Hyro</div>
+                <div class="job-description">
+                    At Hyro, I worked alongside my friend Mizzu to help build and develop a strong, well-organized community. Together, we focused on creating a welcoming and engaging environment for both staff members and the goal of streamlining and optimizing community operations. Our efforts included:
+                </div>
+                <div class="achievements">
+                    <ul>
+                        <li>Increasing overall server activity by engaging with members, encouraging conversations, and helping create a more active and welcoming community.</li>
+                        <li>Designing and implementing new server roles, improving the server's organization, staff hierarchy, and member experience.</li>
+                        <li>Although Hyro's lifespan was short due to the server being maliciously ruined, I gained valuable experience in community management and development while contributing to its growth and success.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
